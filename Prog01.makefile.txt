@@ -1,0 +1,11 @@
+CC = gcc
+
+CFLAGS = -Wall
+
+TARGET = PROG1
+
+all:
+        $(CC) $(CFLAGS) prog01.c -o $(TARGET)
+
+clean:
+        rm -f $(TARGET)
